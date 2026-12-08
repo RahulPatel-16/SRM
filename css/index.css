@@ -616,6 +616,22 @@ section{
 .spices-inner { max-width: 1200px; margin: 0 auto; }
 .spice-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.6rem; }
 
+.b2b-indiamart-link {
+  display: block;
+  width: fit-content;
+  margin: 1.5rem 0 0 auto;
+  color: var(--deep-orange);
+  font-size: 1.5rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+.b2b-indiamart-link:focus-visible {
+  outline: 2px solid var(--deep-orange);
+  outline-offset: 4px;
+}
+.b2b-products .b2b-chutney-img { object-position: center 30%; }
+.b2b-products .b2b-disclaimer { text-align: center; }
+
 .spice-card {
   background: var(--warm-white);
   border: 1px solid var(--border);
